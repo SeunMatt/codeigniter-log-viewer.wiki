@@ -20,7 +20,7 @@ Composer Installation
 Execute:
 
 ```
-composer require seunmatt/codeigniter-log-viewer
+ composer require seunmatt/codeigniter-log-viewer:1.1.2
 ```
 
 Controller Integration for Browser Display
